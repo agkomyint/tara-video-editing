@@ -11,6 +11,9 @@ import base64, io, json, os, re, subprocess, sys, time, urllib.error, urllib.req
 API = "https://generativelanguage.googleapis.com/v1beta/"
 # Optional .env files to read the key from, separated by ";". GEMINI_API_KEY is tried first.
 ENV_FILES = [f for f in os.environ.get("GEMINI_ENV_FILES", "").split(";") if f]
+_LOCAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "local.json")  # private, gitignored
+if os.path.exists(_LOCAL):
+    ENV_FILES += json.load(open(_LOCAL, encoding="utf-8-sig")).get("env_files", [])
 XF = 0.8  # game audio crossfade at each cut, seconds
 
 cmd, root = sys.argv[1], os.path.abspath(sys.argv[2])

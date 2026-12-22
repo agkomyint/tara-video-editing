@@ -14,6 +14,10 @@ The goal is a video that communicates well. The script matters most.
 - Be economical with usage: No subagents, short replies, do not watch or re-read more than needed.
 - You cannot hear audio or watch video. Say so, and ask the user to check by ear. Never call it final before they have.
 
+## Consistency
+
+Read `SOUL.md` (next to this file) before writing a script, and use its voice and fixed lines. Change it only when the user asks.
+
 ## Steps
 
 1. **Ask once, only what is missing:** which files, the target length, who the audience is, and what felt weak in the old video.

@@ -10,3 +10,4 @@ recordings/
 .env*
 __pycache__/
 .pentool/
+local.json
