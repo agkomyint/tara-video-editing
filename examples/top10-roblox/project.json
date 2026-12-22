@@ -1,0 +1,17 @@
+{
+  "source_dir": "recordings",
+  "output": "final.mp4",
+  "voice": "Fenrir",
+  "sections": [
+    {"title": "#10  RIVALS", "clips": [["rival.mp4", 92.0, 122.0], ["rival.mp4", 145.0, 175.0]]},
+    {"title": "#9  Pet Simulator 99", "clips": [["PET SIMULATOR.mp4", 2.0, 33.5], ["PET SIMULATOR.mp4", 37.0, 65.5]]},
+    {"title": "#8  Murder Mystery 2", "clips": [["murder-mystery-2.mp4", 2.4, 24.0], ["murder-mystery-2.mp4", 29.0, 66.0]]},
+    {"title": "#7  Snipe For Animals", "clips": [["snipe-for-animals.mp4", 200.0, 230.0], ["snipe-for-animals.mp4", 640.0, 670.0]]},
+    {"title": "#6  99 Nights in the Forest", "clips": [["99-night.mp4", 130.0, 160.0], ["99-night.mp4", 236.0, 266.0]]},
+    {"title": "#5  Blox Fruits", "clips": [["bloxfruit.mp4", 90.0, 150.0]]},
+    {"title": "#4  Brookhaven RP", "clips": [["bookheaven.mp4", 112.0, 172.0]]},
+    {"title": "#3  Anime Pixel Legends", "clips": [["anime-pixel-legends.mp4", 10.0, 28.0], ["anime-pixel-legends.mp4", 93.0, 113.0], ["anime-pixel-legends.mp4", 158.0, 180.0]]},
+    {"title": "#2  Adopt Me!", "clips": [["adoptme.mp4", 110.0, 170.0]]},
+    {"title": "#1  Steal An Egg", "clips": [["stealanegg.mp4", 3.0, 23.0], ["stealanegg.mp4", 62.0, 94.0], ["stealanegg.mp4", 126.0, 137.0]]}
+  ]
+}
